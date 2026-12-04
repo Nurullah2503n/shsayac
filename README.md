@@ -1,10 +1,9 @@
-# Kilometre Sayacı & GPS Hız Ölçer (KM/S)
+# Kilometre Sayacı & GPS Hız Ölçer (KM/S) — v1.3.0
 
-Android cihazlar için GPS tabanlı dijital hız, hız limiti uyarısı ve harita üzerinde gidilen rota göstergesi sunan uygulama.
+Android cihazlar için GPS tabanlı dijital hız, hız limiti uyarısı, sesli uyarı, yolculuk geçmişi, GPX dışa aktarma ve harita üzerinde gidilen rota göstergesi sunan uygulama.
 
-## Özellikler
-- **Anlık Hız (KM/S):** GPS üzerinden yüksek hassasiyetli anlık hız ölçümü ve dairesel gösterge paneli.
-- **Hız Limiti ve Uyarı:** Ayarlanabilir hız limiti (`KM/S`), limit aşıldığında görsel kırmızı uyarı ve isteğe bağlı sesli/titreşimli uyarı.
-- **Haritada Gidilen Yol Göstergesi:** GPS ile kaydedilen rotayı (`Polyline`) ve güncel konumu harita üzerinde çizme (`osmdroid` tabanlı, ek API anahtarı gerektirmeyen harita görünümü).
-- **Yolculuk İstatistikleri:** Toplam mesafe (km), maksimum hız, ortalama hız ve süre sayacı.
-- **Özel Vektör İkon:** Koyu lacivert ve neon turkuaz/turuncu hız kadranı temalı özel Android Adaptive Icon.
+## Geliştirmeler (v1.3.0)
+- **Yolculuk Geçmişi Listesi:** Tamamlanan veya sıfırlanan yolculukların mesafe, maksimum hız, ortalama hız, süre ve tarih/saat bilgisiyle uygulama içinde listelenmesi ve incelenmesi.
+- **GPX Rota Dışa Aktarma:** Kaydedilen GPS rotasının standart `.gpx` dosyası olarak cihaz depolamasına (`Downloads/KmhSpeedometer`) aktarılması.
+- **Harita Katman Seçeneği:** Standart harita (`Mapnik`) ile topografik/açık katman arasında tek dokunuşla geçiş.
+- **Başlangıç & Güncel Konum İşaretçileri + Sesli Hız Limiti Uyarısı:** Önceki sürümlerdeki tüm hız, limit, titreşim, Türkçe TTS ve rota özellikleri korundu.

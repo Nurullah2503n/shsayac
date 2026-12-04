@@ -11,8 +11,12 @@
     <string name="btn_pause">DURAKLAT</string>
     <string name="btn_reset">SIFIRLA</string>
     <string name="btn_set_limit">LİMİT AYARLA</string>
+    <string name="btn_center">ORTALA</string>
+    <string name="btn_history">GEÇMİŞ</string>
+    <string name="btn_export_gpx">GPX AKTAR</string>
     <string name="gps_waiting">GPS Sinyali Bekleniyor...</string>
-    <string name="gps_active">GPS Aktif • Yüksek Hassasiyet</string>
+    <string name="gps_active">GPS Aktif • Hassasiyet: ±%1$dm • Rakım: %2$dm</string>
     <string name="gps_disabled">Konum Kapalı! Lütfen GPS açın.</string>
     <string name="speed_limit_alert">HIZ LİMİTİ AŞILDI!</string>
+    <string name="voice_alert_msg">Dikkat, hız limitini aştınız!</string>
 </resources>
