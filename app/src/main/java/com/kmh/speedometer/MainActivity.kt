@@ -267,7 +267,7 @@ class MainActivity : AppCompatActivity(), LocationListener, TextToSpeech.OnInitL
 
         AlertDialog.Builder(this)
             .setTitle("Yolculuk Geçmişi (${array.length()})")
-            .setItems(lines.toTypedArray(), null)
+            .setItems(lines.toTypedArray()) { _, _ -> }
             .setPositiveButton("Kapat", null)
             .setNeutralButton("Geçmişi Temizle") { _, _ ->
                 prefs.edit().remove("trip_history_json").apply()
