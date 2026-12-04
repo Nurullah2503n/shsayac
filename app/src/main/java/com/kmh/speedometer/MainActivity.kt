@@ -292,30 +292,19 @@ class MainActivity : AppCompatActivity(), LocationListener, TextToSpeech.OnInitL
         val nowIso = isoFormat.format(Date())
 
         val sb = StringBuilder()
-        sb.append("<?xml version="1.0" encoding="UTF-8"?>
-")
-        sb.append("<gpx version="1.1" creator="Kilometre Sayaci">
-")
-        sb.append("  <trk>
-")
-        sb.append("    <name>Rota Kaydi $nowIso</name>
-")
-        sb.append("    <trkseg>
-")
+        sb.append("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n")
+        sb.append("<gpx version=\"1.1\" creator=\"Kilometre Sayaci\">\n")
+        sb.append("  <trk>\n")
+        sb.append("    <name>Rota Kaydi $nowIso</name>\n")
+        sb.append("    <trkseg>\n")
         for (pt in routePoints) {
-            sb.append("      <trkpt lat="${pt.latitude}" lon="${pt.longitude}">
-")
-            sb.append("        <time>$nowIso</time>
-")
-            sb.append("      </trkpt>
-")
+            sb.append("      <trkpt lat=\"\${pt.latitude}\" lon=\"\${pt.longitude}\">\n")
+            sb.append("        <time>$nowIso</time>\n")
+            sb.append("      </trkpt>\n")
         }
-        sb.append("    </trkseg>
-")
-        sb.append("  </trk>
-")
-        sb.append("</gpx>
-")
+        sb.append("    </trkseg>\n")
+        sb.append("  </trk>\n")
+        sb.append("</gpx>\n")
 
         try {
             val downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
