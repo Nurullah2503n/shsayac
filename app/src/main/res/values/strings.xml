@@ -5,10 +5,14 @@
     <string name="label_avg_speed">ORT. HIZ</string>
     <string name="label_distance">MESAFE (KM)</string>
     <string name="label_duration">SÜRE</string>
+    <string name="label_speed_limit">HIZ LİMİTİ</string>
+    <string name="label_route_map">GİDİLEN YOL (HARİTA)</string>
     <string name="btn_start">BAŞLAT</string>
     <string name="btn_pause">DURAKLAT</string>
     <string name="btn_reset">SIFIRLA</string>
+    <string name="btn_set_limit">LİMİT AYARLA</string>
     <string name="gps_waiting">GPS Sinyali Bekleniyor...</string>
     <string name="gps_active">GPS Aktif • Yüksek Hassasiyet</string>
     <string name="gps_disabled">Konum Kapalı! Lütfen GPS açın.</string>
+    <string name="speed_limit_alert">HIZ LİMİTİ AŞILDI!</string>
 </resources>
