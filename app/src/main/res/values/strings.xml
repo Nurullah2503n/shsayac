@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Kilometre Sayacı</string>
+    <string name="unit_kmh">KM/S</string>
+    <string name="label_max_speed">MAKS. HIZ</string>
+    <string name="label_avg_speed">ORT. HIZ</string>
+    <string name="label_distance">MESAFE (KM)</string>
+    <string name="label_duration">SÜRE</string>
+    <string name="btn_start">BAŞLAT</string>
+    <string name="btn_pause">DURAKLAT</string>
+    <string name="btn_reset">SIFIRLA</string>
+    <string name="gps_waiting">GPS Sinyali Bekleniyor...</string>
+    <string name="gps_active">GPS Aktif • Yüksek Hassasiyet</string>
+    <string name="gps_disabled">Konum Kapalı! Lütfen GPS açın.</string>
+</resources>
